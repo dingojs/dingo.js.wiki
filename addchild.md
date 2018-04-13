@@ -9,6 +9,6 @@ args(arr)- an associative array of properties and their values to apply to the e
 
 ```javascript
 var test=addelem('test','div',{style:{""background-color":"blue"});
-var child=addelem('child','h1',{innerHTML:"Hello World!"};
+test.addchild('child','h1',{innerHTML:"Hello World!"};
 test.child.style.color='red';//changes the color
 ```
