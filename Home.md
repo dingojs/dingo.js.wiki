@@ -1,1 +1,1 @@
-Welcome to the Dingo.js wiki! Dingo.js is a versatile web framework that allows you to control all components of your web app from within JS. It also makes it easy to extend the language through the use of models.
+Welcome to the Dingo.js wiki! Dingo.js is a versatile web framework that allows you to control all components of your web app from within JS. It also makes it easy to extend the language through the use of models. To see code examples and to learn more about the language, visit [https://dingojs.github.io]
